@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>robo4 — quadruped robot with knees (Arduino Uno + shield)</title>
 <meta name="description" content="Complete plan to build a four-legged robot with knees: 8 MG90S servos, Arduino Uno, and Sensor Shield V5. Parts, wiring diagrams, calibration, and code.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/robo4/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/robo4/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/robo4/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -120,9 +120,9 @@
   <a class="brand" href="#top"><span class="emoji">🐕</span> robo4</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">About</a>
@@ -133,7 +133,7 @@
     <a class="sec" href="#problemas">Troubleshooting</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/robo4" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/robo4" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -146,7 +146,7 @@
       <p class="lead">8 servos, an Arduino Uno, and a shield. Parts, wiring, calibration, and code are ready to help your robot stand and walk.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/robo4" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo4" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="robo4 banner: quadruped robot with 8 servos, Arduino Uno, and shield"></figure>
@@ -162,11 +162,11 @@
   <span class="chip">About</span>
   <h2>A simple quadruped that really walks</h2>
   <p class="sub">Two joints per leg are the minimum needed for the foot to lift, move forward, and come down. The rest is calibration and timing.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="robo4 stages: parts, assembly, wiring, calibration, kinematics, and gait" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="robo4 stages: parts, assembly, wiring, calibration, kARCKHÉtics, and gait" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🦿 Real knees</h3><p>Each leg has a hip and a knee (8 MG90S metal gear servos). The foot follows an arc: it lifts, moves forward, and plants.</p></div>
     <div class="card"><h3>🔌 No breadboard</h3><p>Sensor Shield V5 has 3 pins per port. Plug the servos directly into D2 through D9. A separate power supply powers the servos.</p></div>
-    <div class="card"><h3>🧮 Ready-to-use code</h3><p>Inverse kinematics, trot, slow walk, turns, and saved calibration. Control it with letters in the Serial Monitor.</p></div>
+    <div class="card"><h3>🧮 Ready-to-use code</h3><p>Inverse kARCKHÉtics, trot, slow walk, turns, and saved calibration. Control it with letters in the Serial Monitor.</p></div>
   </div>
 </div></section>
 
@@ -184,7 +184,7 @@
     <span>Trot</span>
   </div>
   <div class="grid g3" style="margin-top:22px">
-    <div class="card"><h3>Where the foot should be</h3><p>The code uses millimeters: “foot 15 mm forward and 85 mm below the hip.” Inverse kinematics (the law of cosines) converts that into two angles.</p></div>
+    <div class="card"><h3>Where the foot should be</h3><p>The code uses millimeters: “foot 15 mm forward and 85 mm below the hip.” Inverse kARCKHÉtics (the law of cosines) converts that into two angles.</p></div>
     <div class="card"><h3>Where the servo moves</h3><p>90° on the servo = thigh vertical and knee at a right angle. Hip: 90 + sign × angle + offset. Knee: 90 + sign × (angle − 90) + offset.</p></div>
     <div class="card"><h3>When each foot lifts</h3><p>In the slow walk, one foot lifts at a time (three stay on the ground), and the body shifts to keep its weight over them. In the trot, two diagonal feet lift together. Everything updates 50 times per second.</p></div>
   </div>
@@ -209,7 +209,7 @@
     <tr><td>5.5 × 2.1 mm male P4 plug with pigtail</td><td>1</td><td>R$ 5–10</td><td>Connects the battery to the Uno’s DC jack (the shield covers the VIN pin)</td></tr>
     <tr><td>Red and black 18 AWG wire (~1 m)</td><td>1</td><td>R$ 8–15</td><td>Power line: battery → switch → UBEC → terminal</td></tr>
     <tr><td>2S balance charger</td><td>1</td><td>R$ 60–150</td><td>LiPo batteries must be charged with a balance charger</td></tr>
-    <tr><td>Chassis + 4 thighs + 4 shins</td><td>1 set</td><td>R$ 10–40</td><td>3 mm acrylic or MDF cut to the dimensioned drawing, or 3D printed using the <a href="https://github.com/inematds/robo4/tree/main/pecas/stl">STL files</a> (15 pieces, including 4 corner brackets)</td></tr>
+    <tr><td>Chassis + 4 thighs + 4 shins</td><td>1 set</td><td>R$ 10–40</td><td>3 mm acrylic or MDF cut to the dimensioned drawing, or 3D printed using the <a href="https://github.com/linnoff88-dev/robo4/tree/main/pecas/stl">STL files</a> (15 pieces, including 4 corner brackets)</td></tr>
     <tr><td>Rubber feet, M2/M3 screws, spacers, zip ties, hook-and-loop tape</td><td>kit</td><td>R$ 30–60</td><td>Mounting and grip</td></tr>
     <tr><td>Optional: HC-05 Bluetooth, HC-SR04 ultrasonic sensor, MPU-6050 IMU</td><td>—</td><td>R$ 50–80</td><td>Phone control, obstacle avoidance, balance</td></tr>
   </table></div>
@@ -224,7 +224,7 @@
 <span class="k">arduino-cli lib install Servo</span>
 <span class="c"># Linux: permission to use the USB port (log out and back in afterward)</span>
 <span class="k">sudo usermod -aG dialout $USER</span></pre><p>Clones with a CH340 chip appear as <code>/dev/ttyUSB0</code>. On Windows, you may need the CH340 driver.</p></div>
-    <div class="card"><h3>Project code</h3><p>Download the repository with both sketches: assembly and firmware.</p><pre><span class="k">git clone https://github.com/inematds/robo4</span>
+    <div class="card"><h3>Project code</h3><p>Download the repository with both sketches: assembly and firmware.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/robo4</span>
 <span class="k">cd robo4</span></pre></div>
   </div>
 </div></section>
@@ -237,7 +237,7 @@
   <figure class="dia"><a href="../assets/diagrama-fiacao-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-fiacao-en.svg" alt="Wiring diagram: battery, switch, UBEC, servo power terminal, Uno DC jack, and D2 to D9 pins" loading="lazy"></a><figcaption>Wiring and power: UBEC powers the servos, the Uno’s DC jack powers the logic, and GND is shared. <a href="../assets/diagrama-fiacao-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
   <figure class="dia"><a href="../assets/diagrama-pinos-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-pinos-en.svg" alt="Top-down leg map with code number, pins, and signal for each servo" loading="lazy"></a><figcaption>Leg map: number used in the code, pins, and signal for each servo. <a href="../assets/diagrama-pinos-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
   <figure class="dia"><a href="../assets/diagrama-pecas-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-pecas-en.svg" alt="Dimensioned parts drawing: side wall, base, thigh and shin, and MG90S servo measurements" loading="lazy"></a><figcaption>Dimensioned parts: side wall, base, thigh, and shin. <a href="../assets/diagrama-pecas-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
-  <figure class="dia"><a href="../assets/diagrama-perna-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-perna-en.svg" alt="Leg geometry with a 55 mm thigh, 60 mm shin, and inverse kinematics formulas" loading="lazy"></a><figcaption>One leg to scale and the formulas used by the code. <a href="../assets/diagrama-perna-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
+  <figure class="dia"><a href="../assets/diagrama-perna-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-perna-en.svg" alt="Leg geometry with a 55 mm thigh, 60 mm shin, and inverse kARCKHÉtics formulas" loading="lazy"></a><figcaption>One leg to scale and the formulas used by the code. <a href="../assets/diagrama-perna-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
   <figure class="dia"><a href="../assets/diagrama-calibracao-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-calibracao-en.svg" alt="Three calibration steps: servos at 90 degrees, attach the leg, and fine-tune" loading="lazy"></a><figcaption>Calibration: servo at 90°, attach at a right angle, fine-tune through Serial. <a href="../assets/diagrama-calibracao-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
   <figure class="dia"><a href="../assets/diagrama-marcha-en.svg" target="_blank" rel="noopener"><img src="../assets/diagrama-marcha-en.svg" alt="Trot and slow-walk timing chart showing when each foot lifts" loading="lazy"></a><figcaption>When each foot lifts during the trot and slow walk. <a href="../assets/diagrama-marcha-en.svg" target="_blank" rel="noopener">Open full screen</a></figcaption></figure>
 </div></section>
@@ -280,7 +280,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Upload the firmware</h3>
-    <p>The firmware includes kinematics, gaits, and calibration. Suspend the robot (over a jar, with its legs in the air) the first time you turn it on. If no calibration is saved, it starts in assembly mode with everything at 90°. It will stand only when you tell it to.</p>
+    <p>The firmware includes kARCKHÉtics, gaits, and calibration. Suspend the robot (over a jar, with its legs in the air) the first time you turn it on. If no calibration is saved, it starts in assembly mode with everything at 90°. It will stand only when you tell it to.</p>
 <pre><span class="k">arduino-cli compile --fqbn arduino:avr:uno firmware/robo4</span>
 <span class="k">arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/robo4</span>
 <span class="k">arduino-cli monitor -p /dev/ttyACM0 -c baudrate=9600</span>  <span class="c"># robo4 pronto (sem calibracao: modo montagem, 90 graus).</span></pre>
@@ -350,7 +350,7 @@
     <tr><td>IMU</td><td>Sensor that measures tilt and rotation (for example, MPU-6050).</td></tr>
     <tr><td>DC jack / P4</td><td>Round power connector on the Uno and the plug that fits into it.</td></tr>
     <tr><td>FQBN</td><td>Fully Qualified Board Name for <code>arduino-cli</code>: <code>arduino:avr:uno</code>.</td></tr>
-    <tr><td>Inverse kinematics</td><td>Calculation that converts “where the foot should be” into hip and knee angles.</td></tr>
+    <tr><td>Inverse kARCKHÉtics</td><td>Calculation that converts “where the foot should be” into hip and knee angles.</td></tr>
     <tr><td>Slow walk (creep) and trot</td><td>Ways to walk: one foot in the air at a time, or two diagonal feet together.</td></tr>
   </table></div>
 </div></section>
@@ -377,7 +377,7 @@
   <span class="chip">Next steps</span>
   <h2>After it walks</h2>
   <p class="sub">Everything fits on the Uno’s unused pins.</p>
-  <div class="phase"><div class="tag">Now</div><div class="d"><strong>Plan, diagrams, and code</strong><span>Parts list, wiring, calibration, kinematics, and two gaits. The code compiles; it has not been tested on an assembled robot yet.</span></div></div>
+  <div class="phase"><div class="tag">Now</div><div class="d"><strong>Plan, diagrams, and code</strong><span>Parts list, wiring, calibration, kARCKHÉtics, and two gaits. The code compiles; it has not been tested on an assembled robot yet.</span></div></div>
   <div class="phase"><div class="tag">Extra 1</div><div class="d"><strong>Control from your phone</strong><span>HC-05 Bluetooth module on D0/D1: send the same letters from a serial terminal app.</span></div></div>
   <div class="phase"><div class="tag">Extra 2</div><div class="d"><strong>Avoid obstacles</strong><span>HC-SR04 ultrasonic sensor on D10/D11: stop or turn when something gets close.</span></div></div>
   <div class="phase"><div class="tag">Extra 3</div><div class="d"><strong>Balance</strong><span>MPU-6050 IMU on A4/A5: reads the tilt and adjusts each leg’s height.</span></div></div>
@@ -387,8 +387,8 @@
   <div class="wrap">
     <div class="pill">Arduino Uno</div><div class="pill">Sensor Shield V5</div><div class="pill">8× MG90S</div><div class="pill">C++ / Servo.h</div>
     <p style="margin-top:18px">robo4 · quadruped with knees ·
-      <a href="https://github.com/inematds/robo4">inematds/robo4</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/robo4">linnoff88-dev/robo4</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

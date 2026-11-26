@@ -1,6 +1,6 @@
 # robo4 — robot cuadrúpedo con rodillas
 
-[![robo4 — robot cuadrúpedo](guia/assets/banner-es.jpg)](https://inematds.github.io/robo4/guia/es/)
+[![robo4 — robot cuadrúpedo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ robo4 es un plan completo para construir en casa un pequeño robot de cuatro pat
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://inematds.github.io/robo4/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 Plan detallado (decisiones, piezas, pines, problemas comunes): [PLANO.md](PLANO.md) (en portugués)
 
@@ -55,4 +55,4 @@ El código compila para `arduino:avr:uno` (38% de la memoria de programa, 19% de
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club).
+Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).

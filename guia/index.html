@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>robo4 — robô quadrúpede com joelhos (Arduino Uno + shield)</title>
 <meta name="description" content="Plano completo para montar um robô de quatro patas com joelhos: 8 servos MG90S, Arduino Uno e Sensor Shield V5. Peças, diagramas de fiaçêo, calibraçêo e código.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/robo4/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/robo4/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/robo4/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -120,9 +120,9 @@
   <a class="brand" href="#top"><span class="emoji">🐕</span> robo4</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
@@ -133,7 +133,7 @@
     <a class="sec" href="#problemas">Problemas</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/robo4" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/robo4" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -146,7 +146,7 @@
       <p class="lead">8 servos, um Arduino Uno e um shield. Peças, fiaçêo, calibraçêo e código prontos para ele ficar em pé e andar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/inematds/robo4" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo4" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/banner.jpg" alt="Banner do robo4: robô quadrúpede com 8 servos, Arduino Uno e shield"></figure>
@@ -209,7 +209,7 @@
     <tr><td>Plugue P4 macho 5,5 × 2,1 mm com rabicho</td><td>1</td><td>R$ 5–10</td><td>Leva a bateria ao jack DC do Uno (o shield cobre o pino VIN)</td></tr>
     <tr><td>Fio 18 AWG vermelho e preto (~1 m)</td><td>1</td><td>R$ 8–15</td><td>Linha de força bateria → chave → UBEC → borne</td></tr>
     <tr><td>Carregador balanceado 2S</td><td>1</td><td>R$ 60–150</td><td>LiPo só carrega com balanceador</td></tr>
-    <tr><td>Chassi + 4 coxas + 4 canelas</td><td>1 jogo</td><td>R$ 10–40</td><td>Acrílico ou MDF de 3 mm cortado pelo desenho com cotas, ou impresso em 3D com os <a href="https://github.com/inematds/robo4/tree/main/pecas/stl">arquivos STL</a> (15 peças, incluindo 4 cantoneiras)</td></tr>
+    <tr><td>Chassi + 4 coxas + 4 canelas</td><td>1 jogo</td><td>R$ 10–40</td><td>Acrílico ou MDF de 3 mm cortado pelo desenho com cotas, ou impresso em 3D com os <a href="https://github.com/linnoff88-dev/robo4/tree/main/pecas/stl">arquivos STL</a> (15 peças, incluindo 4 cantoneiras)</td></tr>
     <tr><td>Pés de borracha, parafusos M2/M3, espaçadores, abraçadeiras, velcro</td><td>kit</td><td>R$ 30–60</td><td>Fixaçêo e aderência</td></tr>
     <tr><td>Opcionais: Bluetooth HC-05, ultrassom HC-SR04, IMU MPU-6050</td><td>—</td><td>R$ 50–80</td><td>Controle pelo celular, desviar de obstáculo, equilíbrio</td></tr>
   </table></div>
@@ -224,7 +224,7 @@
 <span class="k">arduino-cli lib install Servo</span>
 <span class="c"># Linux: permissêo para usar a porta USB (saia e entre na sessêo depois)</span>
 <span class="k">sudo usermod -aG dialout $USER</span></pre><p>Clones com chip CH340 aparecem como <code>/dev/ttyUSB0</code> e, no Windows, podem pedir o driver CH340.</p></div>
-    <div class="card"><h3>Código do projeto</h3><p>Baixe o repositório com os dois sketches: montagem e firmware.</p><pre><span class="k">git clone https://github.com/inematds/robo4</span>
+    <div class="card"><h3>Código do projeto</h3><p>Baixe o repositório com os dois sketches: montagem e firmware.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/robo4</span>
 <span class="k">cd robo4</span></pre></div>
   </div>
 </div></section>
@@ -387,8 +387,8 @@
   <div class="wrap">
     <div class="pill">Arduino Uno</div><div class="pill">Sensor Shield V5</div><div class="pill">8× MG90S</div><div class="pill">C++ / Servo.h</div>
     <p style="margin-top:18px">robo4 · quadrúpede com joelhos ·
-      <a href="https://github.com/inematds/robo4">inematds/robo4</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/robo4">linnoff88-dev/robo4</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

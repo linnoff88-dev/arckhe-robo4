@@ -1,6 +1,6 @@
 # robo4 — quadruped robot with knees
 
-[![robo4 — quadruped robot](guia/assets/banner-en.jpg)](https://inematds.github.io/robo4/guia/en/)
+[![robo4 — quadruped robot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ robo4 is a complete plan for building a small, walking quadruped robot at home (
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://inematds.github.io/robo4/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 Detailed plan (decisions, parts, pins, common issues): [PLANO.md](PLANO.md) (in Portuguese)
 
@@ -20,7 +20,7 @@ Detailed plan (decisions, parts, pins, common issues): [PLANO.md](PLANO.md) (in 
 |---|---|
 | `PLANO.md` | Complete build plan |
 | `firmware/montagem/` | Sketch that sets all 8 servos to 90° for attaching the legs |
-| `firmware/robo4/` | Firmware: inverse kinematics, trot, slow walk, turning, EEPROM calibration |
+| `firmware/robo4/` | Firmware: inverse kARCKHÉtics, trot, slow walk, turning, EEPROM calibration |
 | `guia/assets/diagrama-*.svg` | Diagrams: wiring, pins, leg geometry, calibration, gait (PT, `-en`, `-es`) |
 | `guia/assets/*.jpg` | AI-generated illustrations (kit, exploded view, leg, wiring, assembled robot) |
 | `guia/` | Guide page in PT, `guia/en/`, and `guia/es/` |
@@ -55,4 +55,4 @@ The code compiles for `arduino:avr:uno` (38% of program memory, 19% of RAM). **I
 
 ---
 
-Made by [INEMA.CLUB](https://inema.club).
+Made by [ARCKHÉ AI](https://ARCKHÉ AI).

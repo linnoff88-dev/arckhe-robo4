@@ -1,8 +1,8 @@
 # robo4 — peças para impressêo 3D (STL)
 
 Peças do quadrúpede robo4 (Arduino Uno + Sensor Shield V5 + 8 servos MG90S), feitas a partir das cotas do
-[desenho de peças](https://inematds.github.io/robo4/guia/assets/diagrama-pecas.svg). Guia completo:
-https://inematds.github.io/robo4/guia/
+[desenho de peças](https://linnoff88-dev.github.io/arckhe-/guia/assets/diagrama-pecas.svg). Guia completo:
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 | Arquivo | Medida (mm) | Quantas imprimir |
 |---|---|---|

@@ -6,7 +6,7 @@
 </div>
 
 
-[![robo4 ê¢â¬â robêÂ´ quadrêÂºpede](guia/assets/banner.jpg)](https://inematds.github.io/robo4/guia/)
+[![robo4 ê¢â¬â robêÂ´ quadrêÂºpede](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,7 +16,7 @@ O robo4 êÂ© um plano completo para construir, em casa, um pequeno robêÂ
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/robo4/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 Plano detalhado (decisêÂµes, peêÂ§as, pinos, problemas comuns): [PLANO.md](PLANO.md)
 
@@ -61,7 +61,7 @@ O cêÂ³digo compila para `arduino:avr:uno` (38% da memêÂ³ria de program
 
 ---
 
-Feito por [INEMA.CLUB](https://inema.club).
+Feito por [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 

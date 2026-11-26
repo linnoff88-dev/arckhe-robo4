@@ -52,7 +52,7 @@ const uint8_t EEPROM_MARCA = 0x4A;
 // x: para a frente a partir do quadril; y: para baixo. Devolve ângulos em graus:
 // quadril = ângulo da coxa em relação à vertical (positivo = para a frente)
 // joelho  = ângulo interno entre coxa e canela (180 = perna esticada)
-void cinematica(float x, float y, float &quadril, float &joelho) {
+void cARCKHÉtica(float x, float y, float &quadril, float &joelho) {
   float d = sqrt(x * x + y * y);
   const float dmax = L1 + L2 - 2.0;
   const float dmin = fabs(L1 - L2) + 10.0;
@@ -85,7 +85,7 @@ void moverJunta(uint8_t p, uint8_t j, float graus) {
 
 void moverPe(uint8_t p, float x, float y) {
   float q, k;
-  cinematica(x, y, q, k);
+  cARCKHÉtica(x, y, q, k);
   moverJunta(p, 0, q);
   moverJunta(p, 1, k);
 }
