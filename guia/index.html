@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>robo4 — robô quadrúpede com joelhos (Arduino Uno + shield)</title>
-<meta name="description" content="Plano completo para montar um robô de quatro patas com joelhos: 8 servos MG90S, Arduino Uno e Sensor Shield V5. Peças, diagramas de fiação, calibração e código.">
+<meta name="description" content="Plano completo para montar um robô de quatro patas com joelhos: 8 servos MG90S, Arduino Uno e Sensor Shield V5. Peças, diagramas de fiaçêo, calibraçêo e código.">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/robo4/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/robo4/guia/en/">
 <link rel="alternate" hreflang="es" href="https://inematds.github.io/robo4/guia/es/">
@@ -143,7 +143,7 @@
     <div>
       <span class="chip">Robótica · Arduino Uno + Sensor Shield</span>
       <h1>Monte um robô de quatro patas com <span class="amb">joelhos</span></h1>
-      <p class="lead">8 servos, um Arduino Uno e um shield. Peças, fiação, calibração e código prontos para ele ficar em pé e andar.</p>
+      <p class="lead">8 servos, um Arduino Uno e um shield. Peças, fiaçêo, calibraçêo e código prontos para ele ficar em pé e andar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
         <a class="btn ghost" href="https://github.com/inematds/robo4" target="_blank" rel="noopener">Ver no GitHub</a>
@@ -155,18 +155,18 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O robo4 é um plano completo para construir, em casa, um pequeno robô de quatro patas (uns 20 cm) que anda. Cada perna tem dois motores pequenos, chamados servos: um no quadril e outro no joelho. Quem controla tudo é um Arduino Uno com uma placa de encaixe (shield) por cima, onde os 8 servos são plugados. Aqui estão a lista de peças, os diagramas de fiação, o passo a passo de montagem e calibração, e o código que já compila. Serve para quem quer aprender robótica com as mãos; precisa de um computador, das peças da lista e de uma tarde para montar.</p>
+  <p>O robo4 é um plano completo para construir, em casa, um pequeno robô de quatro patas (uns 20 cm) que anda. Cada perna tem dois motores pequenos, chamados servos: um no quadril e outro no joelho. Quem controla tudo é um Arduino Uno com uma placa de encaixe (shield) por cima, onde os 8 servos sêo plugados. Aqui estêo a lista de peças, os diagramas de fiaçêo, o passo a passo de montagem e calibraçêo, e o código que já compila. Serve para quem quer aprender robótica com as mêos; precisa de um computador, das peças da lista e de uma tarde para montar.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Um quadrúpede simples, que anda de verdade</h2>
-  <p class="sub">Duas juntas por perna é o mínimo para o pé subir, ir para a frente e descer. O resto é calibração e ritmo.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Etapas do robo4: peças, montagem, fiação, calibração, cinemática e marcha" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">Duas juntas por perna é o mínimo para o pé subir, ir para a frente e descer. O resto é calibraçêo e ritmo.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Etapas do robo4: peças, montagem, fiaçêo, calibraçêo, cinemática e marcha" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🦿 Joelhos de verdade</h3><p>Quadril e joelho em cada perna (8 servos MG90S de engrenagem de metal). O pé faz um arco: sobe, avança e apoia.</p></div>
     <div class="card"><h3>🔌 Sem protoboard</h3><p>O Sensor Shield V5 tem 3 pinos por porta: os servos plugam direto no D2 a D9. A força dos servos vem de uma fonte separada.</p></div>
-    <div class="card"><h3>🧮 Código pronto</h3><p>Cinemática inversa, trote, marcha lenta, giro e calibração salva na memória. Controle por letras no Monitor Serial.</p></div>
+    <div class="card"><h3>🧮 Código pronto</h3><p>Cinemática inversa, trote, marcha lenta, giro e calibraçêo salva na memória. Controle por letras no Monitor Serial.</p></div>
   </div>
 </div></section>
 
@@ -186,15 +186,15 @@
   <div class="grid g3" style="margin-top:22px">
     <div class="card"><h3>Onde o pé deve estar</h3><p>O código pensa em milímetros: "pé 15 mm à frente e 85 mm abaixo do quadril". A cinemática inversa (lei dos cossenos) converte isso em dois ângulos.</p></div>
     <div class="card"><h3>Para onde o servo vai</h3><p>90° no servo = coxa na vertical e joelho em ângulo reto. Quadril: 90 + sinal × ângulo + ajuste. Joelho: 90 + sinal × (ângulo − 90) + ajuste.</p></div>
-    <div class="card"><h3>Quando cada pé sobe</h3><p>Na marcha lenta sobe um pé por vez (três no chão) e o corpo balança para o peso ficar sobre eles. No trote sobem dois pés em diagonal. Tudo atualizado 50 vezes por segundo.</p></div>
+    <div class="card"><h3>Quando cada pé sobe</h3><p>Na marcha lenta sobe um pé por vez (três no chêo) e o corpo balança para o peso ficar sobre eles. No trote sobem dois pés em diagonal. Tudo atualizado 50 vezes por segundo.</p></div>
   </div>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Peças e ferramentas</span>
   <h2>O que comprar</h2>
-  <p class="sub">Preços em reais são estimativas de outubro de 2026. Total básico: R$ 450 a 850, sem impressora 3D e sem os opcionais.</p>
-  <figure class="dia"><img src="assets/kit-pecas.jpg" alt="Ilustração com todas as peças do robô organizadas sobre a bancada" loading="lazy"><figcaption>Ilustração gerada por IA: o kit completo antes da montagem.</figcaption></figure>
+  <p class="sub">Preços em reais sêo estimativas de outubro de 2026. Total básico: R$ 450 a 850, sem impressora 3D e sem os opcionais.</p>
+  <figure class="dia"><img src="assets/kit-pecas.jpg" alt="Ilustraçêo com todas as peças do robô organizadas sobre a bancada" loading="lazy"><figcaption>Ilustraçêo gerada por IA: o kit completo antes da montagem.</figcaption></figure>
   <p class="sub" style="margin:0 0 8px;font-size:.88rem">No celular, arraste a tabela para o lado para ver todas as colunas.</p>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Item</th><th>Qtd</th><th>Estimativa</th><th>Por que este</th></tr>
@@ -203,14 +203,14 @@
     <tr><td>Micro servo MG90S</td><td>8 (+1 reserva)</td><td>R$ 18–30 cada</td><td>Engrenagem de metal aguenta o peso no joelho; o SG90 de plástico espana</td></tr>
     <tr><td>Bateria LiPo 2S 7,4 V, 1000–2200 mAh, XT60</td><td>1</td><td>R$ 70–140</td><td>Alimenta servos e Arduino</td></tr>
     <tr><td>UBEC / step-down 5–6 V, 5 A ou mais</td><td>1</td><td>R$ 20–45</td><td>8 servos puxam 4 a 6 A no pico</td></tr>
-    <tr><td>Porta-fusível de lâmina + fusível 7,5 A</td><td>1</td><td>R$ 8–15</td><td>Logo depois do XT60: um curto não derrete fio nem trilha</td></tr>
+    <tr><td>Porta-fusível de lâmina + fusível 7,5 A</td><td>1</td><td>R$ 8–15</td><td>Logo depois do XT60: um curto nêo derrete fio nem trilha</td></tr>
     <tr><td>Chave liga/desliga (≥ 5 A)</td><td>1</td><td>R$ 5–10</td><td>Cortar tudo de uma vez</td></tr>
-    <tr><td>Alarme de tensão para LiPo (bipador)</td><td>1</td><td>R$ 8–15</td><td>Apita antes de a bateria descer demais</td></tr>
+    <tr><td>Alarme de tensêo para LiPo (bipador)</td><td>1</td><td>R$ 8–15</td><td>Apita antes de a bateria descer demais</td></tr>
     <tr><td>Plugue P4 macho 5,5 × 2,1 mm com rabicho</td><td>1</td><td>R$ 5–10</td><td>Leva a bateria ao jack DC do Uno (o shield cobre o pino VIN)</td></tr>
     <tr><td>Fio 18 AWG vermelho e preto (~1 m)</td><td>1</td><td>R$ 8–15</td><td>Linha de força bateria → chave → UBEC → borne</td></tr>
     <tr><td>Carregador balanceado 2S</td><td>1</td><td>R$ 60–150</td><td>LiPo só carrega com balanceador</td></tr>
     <tr><td>Chassi + 4 coxas + 4 canelas</td><td>1 jogo</td><td>R$ 10–40</td><td>Acrílico ou MDF de 3 mm cortado pelo desenho com cotas, ou impresso em 3D com os <a href="https://github.com/inematds/robo4/tree/main/pecas/stl">arquivos STL</a> (15 peças, incluindo 4 cantoneiras)</td></tr>
-    <tr><td>Pés de borracha, parafusos M2/M3, espaçadores, abraçadeiras, velcro</td><td>kit</td><td>R$ 30–60</td><td>Fixação e aderência</td></tr>
+    <tr><td>Pés de borracha, parafusos M2/M3, espaçadores, abraçadeiras, velcro</td><td>kit</td><td>R$ 30–60</td><td>Fixaçêo e aderência</td></tr>
     <tr><td>Opcionais: Bluetooth HC-05, ultrassom HC-SR04, IMU MPU-6050</td><td>—</td><td>R$ 50–80</td><td>Controle pelo celular, desviar de obstáculo, equilíbrio</td></tr>
   </table></div>
   <div class="grid g3">
@@ -222,7 +222,7 @@
 <span class="k">arduino-cli core update-index</span>
 <span class="k">arduino-cli core install arduino:avr</span>
 <span class="k">arduino-cli lib install Servo</span>
-<span class="c"># Linux: permissão para usar a porta USB (saia e entre na sessão depois)</span>
+<span class="c"># Linux: permissêo para usar a porta USB (saia e entre na sessêo depois)</span>
 <span class="k">sudo usermod -aG dialout $USER</span></pre><p>Clones com chip CH340 aparecem como <code>/dev/ttyUSB0</code> e, no Windows, podem pedir o driver CH340.</p></div>
     <div class="card"><h3>Código do projeto</h3><p>Baixe o repositório com os dois sketches: montagem e firmware.</p><pre><span class="k">git clone https://github.com/inematds/robo4</span>
 <span class="k">cd robo4</span></pre></div>
@@ -232,13 +232,13 @@
 <section id="diagramas"><div class="wrap">
   <span class="chip">Diagramas</span>
   <h2>Tudo o que você precisa olhar enquanto monta</h2>
-  <p class="sub">Os diagramas estão em SVG no repositório (<code>guia/assets/</code>). No celular eles ficam pequenos: toque em "Abrir em tela cheia". Para imprimir o desenho das peças em tamanho real, use as cotas escritas nele (em mm), não a escala da tela.</p>
-  <div class="aviso"><strong>Regra número 1:</strong> os 8 servos nunca são alimentados pelo 5 V do Uno. Tire o jumper SEL do shield (a pecinha plástica que liga o 5 V do Uno aos pinos V dos servos) e ligue o UBEC no borne (conector de parafuso) dos servos. As trilhas do shield são finas: se os servos tremerem com o robô andando, reforce levando um fio 18 AWG do UBEC direto à fileira de pinos V.</div>
-  <figure class="dia"><a href="assets/diagrama-fiacao.svg" target="_blank" rel="noopener"><img src="assets/diagrama-fiacao.svg" alt="Diagrama de fiação: bateria, chave, UBEC, borne dos servos, jack DC do Uno e pinos D2 a D9" loading="lazy"></a><figcaption>Fiação e energia: força dos servos pelo UBEC, lógica pelo jack DC do Uno, GND comum. <a href="assets/diagrama-fiacao.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
+  <p class="sub">Os diagramas estêo em SVG no repositório (<code>guia/assets/</code>). No celular eles ficam pequenos: toque em "Abrir em tela cheia". Para imprimir o desenho das peças em tamanho real, use as cotas escritas nele (em mm), nêo a escala da tela.</p>
+  <div class="aviso"><strong>Regra número 1:</strong> os 8 servos nunca sêo alimentados pelo 5 V do Uno. Tire o jumper SEL do shield (a pecinha plástica que liga o 5 V do Uno aos pinos V dos servos) e ligue o UBEC no borne (conector de parafuso) dos servos. As trilhas do shield sêo finas: se os servos tremerem com o robô andando, reforce levando um fio 18 AWG do UBEC direto à fileira de pinos V.</div>
+  <figure class="dia"><a href="assets/diagrama-fiacao.svg" target="_blank" rel="noopener"><img src="assets/diagrama-fiacao.svg" alt="Diagrama de fiaçêo: bateria, chave, UBEC, borne dos servos, jack DC do Uno e pinos D2 a D9" loading="lazy"></a><figcaption>Fiaçêo e energia: força dos servos pelo UBEC, lógica pelo jack DC do Uno, GND comum. <a href="assets/diagrama-fiacao.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
   <figure class="dia"><a href="assets/diagrama-pinos.svg" target="_blank" rel="noopener"><img src="assets/diagrama-pinos.svg" alt="Mapa das pernas vista de cima com número no código, pinos e sinal de cada servo" loading="lazy"></a><figcaption>Mapa das pernas: número usado no código, pinos e sinal de cada servo. <a href="assets/diagrama-pinos.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
   <figure class="dia"><a href="assets/diagrama-pecas.svg" target="_blank" rel="noopener"><img src="assets/diagrama-pecas.svg" alt="Desenho das peças com medidas: parede lateral, base, coxa e canela, e medidas do servo MG90S" loading="lazy"></a><figcaption>Peças com medidas: parede lateral, base, coxa e canela. <a href="assets/diagrama-pecas.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
   <figure class="dia"><a href="assets/diagrama-perna.svg" target="_blank" rel="noopener"><img src="assets/diagrama-perna.svg" alt="Geometria da perna com coxa de 55 mm, canela de 60 mm e fórmulas da cinemática inversa" loading="lazy"></a><figcaption>Uma perna em escala e as fórmulas que o código usa. <a href="assets/diagrama-perna.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
-  <figure class="dia"><a href="assets/diagrama-calibracao.svg" target="_blank" rel="noopener"><img src="assets/diagrama-calibracao.svg" alt="Calibração em três passos: servos em 90 graus, encaixe da perna e ajuste fino" loading="lazy"></a><figcaption>Calibração: 90° no servo, encaixe em ângulo reto, ajuste fino pelo Serial. <a href="assets/diagrama-calibracao.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
+  <figure class="dia"><a href="assets/diagrama-calibracao.svg" target="_blank" rel="noopener"><img src="assets/diagrama-calibracao.svg" alt="Calibraçêo em três passos: servos em 90 graus, encaixe da perna e ajuste fino" loading="lazy"></a><figcaption>Calibraçêo: 90° no servo, encaixe em ângulo reto, ajuste fino pelo Serial. <a href="assets/diagrama-calibracao.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
   <figure class="dia"><a href="assets/diagrama-marcha.svg" target="_blank" rel="noopener"><img src="assets/diagrama-marcha.svg" alt="Gráfico de tempo do trote e da marcha lenta mostrando quando cada pé sobe" loading="lazy"></a><figcaption>Quando cada pé sobe no trote e na marcha lenta. <a href="assets/diagrama-marcha.svg" target="_blank" rel="noopener">Abrir em tela cheia</a></figcaption></figure>
 </div></section>
 
@@ -254,33 +254,33 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Shield no Uno, jumper SEL fora</h3>
-    <p>Encaixe o Sensor Shield. Retire o jumper SEL. Com tudo desligado e sem bateria, ponha o multímetro em continuidade (o modo que apita) e encoste uma ponta num pino V de qualquer porta de servo e a outra no pino 5V do Uno (ou no pino 5V do shield): <strong>não pode apitar</strong>. Se apitar, o jumper ainda está ligando os dois (clones variam). Ligue o UBEC no borne dos servos. A lógica do Uno recebe a LiPo pelo jack DC (o conector redondo ao lado do USB), com um plugue P4 5,5 × 2,1 mm: centro positivo, fio vermelho no pino do meio. Confira a polaridade com o multímetro antes de encaixar.</p>
+    <p>Encaixe o Sensor Shield. Retire o jumper SEL. Com tudo desligado e sem bateria, ponha o multímetro em continuidade (o modo que apita) e encoste uma ponta num pino V de qualquer porta de servo e a outra no pino 5V do Uno (ou no pino 5V do shield): <strong>nêo pode apitar</strong>. Se apitar, o jumper ainda está ligando os dois (clones variam). Ligue o UBEC no borne dos servos. A lógica do Uno recebe a LiPo pelo jack DC (o conector redondo ao lado do USB), com um plugue P4 5,5 × 2,1 mm: centro positivo, fio vermelho no pino do meio. Confira a polaridade com o multímetro antes de encaixar.</p>
     <p>O regulador do Uno precisa de uns 7 V no jack. Regule o alarme da LiPo para 3,5 V por célula (7,0 V no total): ele apita antes de o Uno começar a reiniciar.</p>
-    <figure class="dia"><img src="assets/fiacao-bancada.jpg" alt="Ilustração da eletrônica na bancada: Uno com shield, servos plugados, UBEC, chave e bateria" loading="lazy"><figcaption>Ilustração gerada por IA: eletrônica montada na bancada antes de ir para o chassi.</figcaption></figure>
+    <figure class="dia"><img src="assets/fiacao-bancada.jpg" alt="Ilustraçêo da eletrônica na bancada: Uno com shield, servos plugados, UBEC, chave e bateria" loading="lazy"><figcaption>Ilustraçêo gerada por IA: eletrônica montada na bancada antes de ir para o chassi.</figcaption></figure>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Servos soltos em 90°</h3>
-    <p>Plugue os 8 servos nos pinos D2 a D9 (marrom no G, vermelho no V, laranja no S) sem os braços (horns, a pecinha plástica que encaixa no eixo) presos. Com a chave dos servos desligada, carregue o sketch de montagem pelo USB (o Uno pode ter um programa antigo que mexe nos pinos D2 a D9). Depois ligue a chave: os servos vão para 90° um por vez e ficam travados. Não gire o eixo com a mão enquanto estiverem ligados.</p>
+    <p>Plugue os 8 servos nos pinos D2 a D9 (marrom no G, vermelho no V, laranja no S) sem os braços (horns, a pecinha plástica que encaixa no eixo) presos. Com a chave dos servos desligada, carregue o sketch de montagem pelo USB (o Uno pode ter um programa antigo que mexe nos pinos D2 a D9). Depois ligue a chave: os servos vêo para 90° um por vez e ficam travados. Nêo gire o eixo com a mêo enquanto estiverem ligados.</p>
 <pre><span class="k">arduino-cli compile --fqbn arduino:avr:uno firmware/montagem</span>
 <span class="k">arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/montagem</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Monte as pernas com os servos parados</h3>
-    <p>Corte as peças pelo <a href="#diagramas">desenho com medidas</a>. Parafuse os servos do quadril nas janelas das paredes laterais, eixo para fora, e prenda o horn no topo de cada coxa: coxa na vertical, apontando para o chão. Os furos dos 2 parafusos do horn variam por fabricante: encoste o horn na peça, centrado no furo do eixo, e marque os furos com ele (furo central de 3 mm para o parafuso do eixo, furos de 1,5 mm para os parafusos do horn). Encaixe o servo do joelho na janela da coxa com o eixo para fora (o mesmo lado do quadril) e o corpo subindo pela coxa, voltado para dentro do robô. A canela vai no horn do joelho, do lado de fora da coxa, <strong>apontando para a FRENTE do robô</strong> em ângulo reto (vale para as 4 pernas). Se ela apontar para trás, o joelho dobra do jeito errado e o robô não fica em pé, e trocar o sinal no código não resolve. Se o horn não encaixar em ângulo reto exato, use o dente mais próximo: o resto se corrige no passo 7. Opcional: para menos folga, um parafuso M3 com porca travante (porca com anel de nylon que não solta) no lado oposto ao eixo, passando por uma segunda placa, faz de mancal.</p>
-    <figure class="dia"><img src="assets/vista-explodida.jpg" alt="Ilustração da vista explodida do robô com chassi, Arduino, shield, bateria e pernas" loading="lazy"><figcaption>Ilustração gerada por IA: vista explodida (shield, Uno, chassi, bateria e UBEC, pernas).</figcaption></figure>
-    <figure class="dia"><img src="assets/perna-detalhe.jpg" alt="Ilustração de uma perna com servo no quadril e servo no joelho" loading="lazy"><figcaption>Ilustração gerada por IA: servo do quadril no chassi, servo do joelho na ponta da coxa, cabos presos ao longo da perna.</figcaption></figure>
+    <p>Corte as peças pelo <a href="#diagramas">desenho com medidas</a>. Parafuse os servos do quadril nas janelas das paredes laterais, eixo para fora, e prenda o horn no topo de cada coxa: coxa na vertical, apontando para o chêo. Os furos dos 2 parafusos do horn variam por fabricante: encoste o horn na peça, centrado no furo do eixo, e marque os furos com ele (furo central de 3 mm para o parafuso do eixo, furos de 1,5 mm para os parafusos do horn). Encaixe o servo do joelho na janela da coxa com o eixo para fora (o mesmo lado do quadril) e o corpo subindo pela coxa, voltado para dentro do robô. A canela vai no horn do joelho, do lado de fora da coxa, <strong>apontando para a FRENTE do robô</strong> em ângulo reto (vale para as 4 pernas). Se ela apontar para trás, o joelho dobra do jeito errado e o robô nêo fica em pé, e trocar o sinal no código nêo resolve. Se o horn nêo encaixar em ângulo reto exato, use o dente mais próximo: o resto se corrige no passo 7. Opcional: para menos folga, um parafuso M3 com porca travante (porca com anel de nylon que nêo solta) no lado oposto ao eixo, passando por uma segunda placa, faz de mancal.</p>
+    <figure class="dia"><img src="assets/vista-explodida.jpg" alt="Ilustraçêo da vista explodida do robô com chassi, Arduino, shield, bateria e pernas" loading="lazy"><figcaption>Ilustraçêo gerada por IA: vista explodida (shield, Uno, chassi, bateria e UBEC, pernas).</figcaption></figure>
+    <figure class="dia"><img src="assets/perna-detalhe.jpg" alt="Ilustraçêo de uma perna com servo no quadril e servo no joelho" loading="lazy"><figcaption>Ilustraçêo gerada por IA: servo do quadril no chassi, servo do joelho na ponta da coxa, cabos presos ao longo da perna.</figcaption></figure>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Feche o corpo</h3>
-    <p>Uno + shield em cima com espaçadores M3 de 25 mm (assim a placa passa por cima dos servos do quadril); bateria e UBEC embaixo com velcro. Prenda os cabos com abraçadeiras e deixe folga no joelho, senão o fio puxa quando a perna dobra.</p>
+    <p>Uno + shield em cima com espaçadores M3 de 25 mm (assim a placa passa por cima dos servos do quadril); bateria e UBEC embaixo com velcro. Prenda os cabos com abraçadeiras e deixe folga no joelho, senêo o fio puxa quando a perna dobra.</p>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Carregue o firmware</h3>
-    <p>O firmware tem a cinemática, as marchas e a calibração. Deixe o robô suspenso (sobre um pote, pernas no ar) na primeira vez. Sem calibração gravada ele liga em modo montagem, com tudo em 90°, e só fica em pé quando você mandar.</p>
+    <p>O firmware tem a cinemática, as marchas e a calibraçêo. Deixe o robô suspenso (sobre um pote, pernas no ar) na primeira vez. Sem calibraçêo gravada ele liga em modo montagem, com tudo em 90°, e só fica em pé quando você mandar.</p>
 <pre><span class="k">arduino-cli compile --fqbn arduino:avr:uno firmware/robo4</span>
 <span class="k">arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/robo4</span>
 <span class="k">arduino-cli monitor -p /dev/ttyACM0 -c baudrate=9600</span>  <span class="c"># robo4 pronto (sem calibracao: modo montagem, 90 graus).</span></pre>
@@ -288,7 +288,7 @@
 
   <div class="step"><div class="b">7</div><div>
     <h3>Calibre cada junta</h3>
-    <p>Digite <code>m</code> para pôr tudo em 90°. Corrija a junta torta com o comando <code>o &lt;perna&gt; &lt;junta&gt; &lt;graus&gt;</code>, digitado de uma vez e com Enter (o <code>arduino-cli monitor</code> não mostra o que você digita; na Arduino IDE deixe o Monitor Serial em "Nova linha"). O valor <strong>substitui</strong> o ajuste anterior daquela junta, não soma: perna 0 a 3 (FE, FD, TE, TD), junta 0 = quadril, 1 = joelho, graus de −30 a 30. Grave com <code>g</code> na EEPROM (a memória do Uno que não apaga ao desligar).</p>
+    <p>Digite <code>m</code> para pôr tudo em 90°. Corrija a junta torta com o comando <code>o &lt;perna&gt; &lt;junta&gt; &lt;graus&gt;</code>, digitado de uma vez e com Enter (o <code>arduino-cli monitor</code> nêo mostra o que você digita; na Arduino IDE deixe o Monitor Serial em "Nova linha"). O valor <strong>substitui</strong> o ajuste anterior daquela junta, nêo soma: perna 0 a 3 (FE, FD, TE, TD), junta 0 = quadril, 1 = joelho, graus de −30 a 30. Grave com <code>g</code> na EEPROM (a memória do Uno que nêo apaga ao desligar).</p>
 <pre><span class="k">m</span>          <span class="c"># todos em 90°</span>
 <span class="k">o 0 1 -6</span>   <span class="c"># joelho da frente esquerda: −6° (se piorou, use 6)</span>
 <span class="k">p</span>          <span class="c"># mostra os ajustes</span>
@@ -297,14 +297,14 @@
 
   <div class="step"><div class="b">8</div><div>
     <h3>Fique em pé</h3>
-    <p>Digite <code>x</code>. As pernas vão aos poucos até a pose em pé (cada servo anda no máximo 5° a cada 20 ms, o que também poupa a fonte). As quatro devem dobrar igual. Se alguma dobrar para o lado errado, troque o sinal dela em <code>SENTIDO[][]</code> no código, compile e carregue de novo.</p>
+    <p>Digite <code>x</code>. As pernas vêo aos poucos até a pose em pé (cada servo anda no máximo 5° a cada 20 ms, o que também poupa a fonte). As quatro devem dobrar igual. Se alguma dobrar para o lado errado, troque o sinal dela em <code>SENTIDO[][]</code> no código, compile e carregue de novo.</p>
 <pre><span class="c">// firmware/robo4/robo4.ino</span>
 <span class="k">const int8_t SENTIDO[4][2] = {{1, -1}, {-1, 1}, {1, -1}, {-1, 1}};</span></pre>
   </div></div>
 
   <div class="step"><div class="b">9</div><div>
     <h3>Primeiros passos: marcha lenta</h3>
-    <p>Com o robô suspenso, digite <code>c</code> (marcha lenta, em inglês <em>creep</em>) e confira a ordem: trás esquerda, frente esquerda, trás direita, frente direita. O corpo balança para a frente e para trás: é de propósito, para o peso ficar sobre as três pernas no chão. Depois ponha no chão.</p>
+    <p>Com o robô suspenso, digite <code>c</code> (marcha lenta, em inglês <em>creep</em>) e confira a ordem: trás esquerda, frente esquerda, trás direita, frente direita. O corpo balança para a frente e para trás: é de propósito, para o peso ficar sobre as três pernas no chêo. Depois ponha no chêo.</p>
 <p><code>BALANCO</code> só leva o corpo para a frente e para trás. Se tombar para a frente ou para trás, aumente <code>BALANCO</code> (12 → 18) ou diminua <code>PASSO</code>. Se tombar para o lado, o que resolve é baixar a altura com <code>-</code> ou afastar as pernas (base mais larga que 80 mm).</p>
   </div></div>
 
@@ -319,10 +319,10 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Referência visual</span>
   <h2>Como ele fica montado</h2>
-  <p class="sub">Imagens geradas por IA para mostrar o objetivo. Ainda não são fotos de um protótipo real.</p>
+  <p class="sub">Imagens geradas por IA para mostrar o objetivo. Ainda nêo sêo fotos de um protótipo real.</p>
   <div class="ex">
-    <figure><img src="assets/robo4-montado.jpg" alt="Ilustração do robô quadrúpede montado sobre a bancada" loading="lazy"><figcaption>Robô montado: Uno + shield em cima, bateria embaixo, dois servos por perna.</figcaption></figure>
-    <figure><img src="assets/perna-detalhe.jpg" alt="Ilustração de perto de uma perna do robô" loading="lazy"><figcaption>De perto: o joelho é um segundo servo na ponta da coxa.</figcaption></figure>
+    <figure><img src="assets/robo4-montado.jpg" alt="Ilustraçêo do robô quadrúpede montado sobre a bancada" loading="lazy"><figcaption>Robô montado: Uno + shield em cima, bateria embaixo, dois servos por perna.</figcaption></figure>
+    <figure><img src="assets/perna-detalhe.jpg" alt="Ilustraçêo de perto de uma perna do robô" loading="lazy"><figcaption>De perto: o joelho é um segundo servo na ponta da coxa.</figcaption></figure>
   </div>
 </div></section>
 
@@ -339,15 +339,15 @@
     <tr><td>Borne</td><td>Conector com parafuso onde o fio é preso apertando.</td></tr>
     <tr><td>LiPo 2S</td><td>Bateria de lítio-polímero com 2 células em série: 7,4 V nominais.</td></tr>
     <tr><td>XT60</td><td>Conector amarelo comum em baterias LiPo, aguenta corrente alta.</td></tr>
-    <tr><td>UBEC</td><td>Regulador que baixa a tensão da bateria para 5–6 V com corrente suficiente para os servos.</td></tr>
+    <tr><td>UBEC</td><td>Regulador que baixa a tensêo da bateria para 5–6 V com corrente suficiente para os servos.</td></tr>
     <tr><td>AWG</td><td>Medida de espessura do fio: quanto menor o número, mais grosso (18 AWG é mais grosso que 20).</td></tr>
     <tr><td>Mancal</td><td>Apoio do lado oposto ao eixo que deixa a peça girar sem folga.</td></tr>
-    <tr><td>EEPROM</td><td>Memória do Arduino que não apaga ao desligar; guarda a calibração.</td></tr>
+    <tr><td>EEPROM</td><td>Memória do Arduino que nêo apaga ao desligar; guarda a calibraçêo.</td></tr>
     <tr><td>Sketch</td><td>Nome do programa do Arduino (a pasta com o arquivo <code>.ino</code>).</td></tr>
     <tr><td>Monitor Serial</td><td>Janela de texto onde você conversa com o Arduino pelo cabo USB.</td></tr>
-    <tr><td>Step-down</td><td>Regulador que baixa a tensão (o UBEC é um step-down).</td></tr>
-    <tr><td>I2C</td><td>Ligação de 2 fios (A4 e A5 no Uno) usada por sensores como a IMU.</td></tr>
-    <tr><td>IMU</td><td>Sensor que mede inclinação e giro (ex.: MPU-6050).</td></tr>
+    <tr><td>Step-down</td><td>Regulador que baixa a tensêo (o UBEC é um step-down).</td></tr>
+    <tr><td>I2C</td><td>Ligaçêo de 2 fios (A4 e A5 no Uno) usada por sensores como a IMU.</td></tr>
+    <tr><td>IMU</td><td>Sensor que mede inclinaçêo e giro (ex.: MPU-6050).</td></tr>
     <tr><td>Jack DC / P4</td><td>Conector redondo de energia do Uno e o plugue que encaixa nele.</td></tr>
     <tr><td>FQBN</td><td>Nome completo da placa para o <code>arduino-cli</code>: <code>arduino:avr:uno</code>.</td></tr>
     <tr><td>Cinemática inversa</td><td>Conta que transforma "onde o pé deve estar" nos ângulos do quadril e do joelho.</td></tr>
@@ -358,29 +358,29 @@
 <section id="problemas"><div class="wrap">
   <span class="chip">Problemas comuns</span>
   <h2>Se algo der errado</h2>
-  <p class="sub">Quase todo problema de quadrúpede com servo é energia ou calibração.</p>
+  <p class="sub">Quase todo problema de quadrúpede com servo é energia ou calibraçêo.</p>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Sintoma</th><th>Causa provável</th><th>O que fazer</th></tr>
     <tr><td>Arduino reinicia quando os servos mexem</td><td>Servos tirando energia do Uno</td><td>Jumper SEL fora, servos só pelo UBEC, GND comum</td></tr>
     <tr><td>Servo treme parado</td><td>Fonte fraca ou fio fino</td><td>UBEC de 5 A ou mais, fio 18 AWG na linha de força, bateria carregada</td></tr>
-    <tr><td>Servo esquenta</td><td>Forçando contra o limite</td><td>Ajuste com o comando <code>o</code>; veja se a perna não bate no chassi</td></tr>
+    <tr><td>Servo esquenta</td><td>Forçando contra o limite</td><td>Ajuste com o comando <code>o</code>; veja se a perna nêo bate no chassi</td></tr>
     <tr><td>Perna dobra para o lado errado</td><td>Sinal invertido, ou canela montada apontando para trás</td><td>Confira se a canela aponta para a frente em 90° (passo 4); se sim, troque o sinal em <code>SENTIDO[][]</code></td></tr>
     <tr><td>Anda torto</td><td>Lados calibrados diferente</td><td>Comando <code>m</code>, depois iguale as pernas com o comando <code>o</code></td></tr>
     <tr><td>Tropeça</td><td>Pé sobe pouco</td><td>Aumente <code>ELEVA</code> (constantes no topo de <code>firmware/robo4/robo4.ino</code>)</td></tr>
     <tr><td>Cai para o lado no trote</td><td>Passo longo ou rápido demais</td><td>Diminua <code>PASSO</code> ou aumente <code>CICLO_TROTE</code></td></tr>
-    <tr><td>Não carrega o código</td><td>Bluetooth ligado no D0/D1</td><td>Desligue o módulo durante o upload</td></tr>
+    <tr><td>Nêo carrega o código</td><td>Bluetooth ligado no D0/D1</td><td>Desligue o módulo durante o upload</td></tr>
   </table></div>
-  <div class="aviso"><strong>Bateria LiPo:</strong> carregue só com carregador balanceado e por perto. Não descarregue abaixo de 6,6 V no total. Bateria estufada vai para o descarte, nunca para o robô.</div>
+  <div class="aviso"><strong>Bateria LiPo:</strong> carregue só com carregador balanceado e por perto. Nêo descarregue abaixo de 6,6 V no total. Bateria estufada vai para o descarte, nunca para o robô.</div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Próximos passos</span>
   <h2>Depois que ele andar</h2>
   <p class="sub">Tudo cabe nos pinos que ficaram livres no Uno.</p>
-  <div class="phase"><div class="tag">Agora</div><div class="d"><strong>Plano, diagramas e código</strong><span>Lista de peças, fiação, calibração, cinemática e duas marchas. O código compila; ainda não foi testado num robô montado.</span></div></div>
+  <div class="phase"><div class="tag">Agora</div><div class="d"><strong>Plano, diagramas e código</strong><span>Lista de peças, fiaçêo, calibraçêo, cinemática e duas marchas. O código compila; ainda nêo foi testado num robô montado.</span></div></div>
   <div class="phase"><div class="tag">Extra 1</div><div class="d"><strong>Controle pelo celular</strong><span>Módulo Bluetooth HC-05 no D0/D1: as mesmas letras, mandadas por um app de terminal serial.</span></div></div>
   <div class="phase"><div class="tag">Extra 2</div><div class="d"><strong>Desviar de obstáculos</strong><span>Sensor ultrassônico HC-SR04 no D10/D11: para ou gira quando algo chega perto.</span></div></div>
-  <div class="phase"><div class="tag">Extra 3</div><div class="d"><strong>Equilíbrio</strong><span>IMU MPU-6050 no A4/A5: lê a inclinação e corrige a altura de cada perna.</span></div></div>
+  <div class="phase"><div class="tag">Extra 3</div><div class="d"><strong>Equilíbrio</strong><span>IMU MPU-6050 no A4/A5: lê a inclinaçêo e corrige a altura de cada perna.</span></div></div>
 </div></section>
 
 <footer>

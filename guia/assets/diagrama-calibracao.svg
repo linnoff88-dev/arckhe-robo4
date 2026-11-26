@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" font-family="Inter, Arial, sans-serif">
-  <title>Calibração: posição dos servos em 90 graus</title>
+  <title>Calibraçêo: posiçêo dos servos em 90 graus</title>
   <rect width="1100" height="520" rx="16" fill="#0c0c10"/>
-  <text x="40" y="52" fill="#e9e9ee" font-size="28" font-weight="700" font-family="Sora, Inter, sans-serif">Calibração em 3 passos</text>
+  <text x="40" y="52" fill="#e9e9ee" font-size="28" font-weight="700" font-family="Sora, Inter, sans-serif">Calibraçêo em 3 passos</text>
 
   <!-- passo 1 -->
   <g transform="translate(40,90)">

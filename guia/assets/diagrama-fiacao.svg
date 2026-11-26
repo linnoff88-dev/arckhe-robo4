@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Inter, Arial, sans-serif">
-  <title>Fiação e energia do robo4</title>
+  <title>Fiaçêo e energia do robo4</title>
   <defs>
     <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FACC15"/></marker>
   </defs>
   <rect width="1200" height="720" rx="16" fill="#0c0c10"/>
-  <text x="40" y="52" fill="#e9e9ee" font-size="28" font-weight="700" font-family="Sora, Inter, sans-serif">Fiação e energia</text>
+  <text x="40" y="52" fill="#e9e9ee" font-size="28" font-weight="700" font-family="Sora, Inter, sans-serif">Fiaçêo e energia</text>
   <text x="40" y="82" fill="#9a9aa6" font-size="16">Duas linhas de energia separadas: lógica (Arduino) e força (servos). GND comum entre as duas.</text>
 
   <!-- Bateria -->
@@ -78,6 +78,6 @@
     <text x="0" y="108" fill="#e9e9ee" font-size="15">4. Meça a saída do UBEC (5–6 V) antes de ligar servo.</text>
     <text x="0" y="134" fill="#e9e9ee" font-size="15">5. Pico de 8 MG90S ≈ 4–6 A: fonte de 5 A no mínimo.</text>
   </g>
-  <text x="1160" y="700" fill="#5b5b68" font-size="13" text-anchor="end">robo4 · INEMA.CLUB · confira o seu shield: clones mudam a posição do jumper</text>
+  <text x="1160" y="700" fill="#5b5b68" font-size="13" text-anchor="end">robo4 · INEMA.CLUB · confira o seu shield: clones mudam a posiçêo do jumper</text>
   <text id="fusivel" x="300" y="140" fill="#FACC15" font-size="14" font-weight="700">fusível 7,5 A</text>
 </svg>

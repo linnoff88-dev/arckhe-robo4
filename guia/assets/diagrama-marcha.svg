@@ -4,7 +4,7 @@
   <text x="40" y="52" fill="#e9e9ee" font-size="28" font-weight="700" font-family="Sora, Inter, sans-serif">Quando cada pé sobe</text>
   <text x="40" y="82" fill="#9a9aa6" font-size="16">Um ciclo completo da esquerda para a direita.</text>
   <!-- legenda -->
-  <rect x="660" y="60" width="28" height="18" rx="4" fill="#272730"/><text x="696" y="75" fill="#e9e9ee" font-size="15">pé no chão (empurra)</text>
+  <rect x="660" y="60" width="28" height="18" rx="4" fill="#272730"/><text x="696" y="75" fill="#e9e9ee" font-size="15">pé no chêo (empurra)</text>
   <rect x="870" y="60" width="28" height="18" rx="4" fill="#FACC15"/><text x="906" y="75" fill="#e9e9ee" font-size="15">pé no ar</text>
 
   <!-- TROTE: x0=200, largura 820 -->

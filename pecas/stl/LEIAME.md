@@ -1,4 +1,4 @@
-# robo4 — peças para impressão 3D (STL)
+# robo4 — peças para impressêo 3D (STL)
 
 Peças do quadrúpede robo4 (Arduino Uno + Sensor Shield V5 + 8 servos MG90S), feitas a partir das cotas do
 [desenho de peças](https://inematds.github.io/robo4/guia/assets/diagrama-pecas.svg). Guia completo:
@@ -42,4 +42,4 @@ Mudou alguma medida? Edite `cad/gerar_stl.py` e rode
 `python cad/gerar_stl.py` (precisa de `pip install manifold3d trimesh numpy`). Se mudar o comprimento da
 coxa (55 mm eixo a eixo) ou da canela (60 mm), troque `L1` e `L2` no `firmware/robo4/robo4.ino`.
 
-Peças ainda não testadas impressas: confira a janela com o seu servo antes de imprimir as 15.
+Peças ainda nêo testadas impressas: confira a janela com o seu servo antes de imprimir as 15.

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Gera os STL das peças do robo4 (impressão 3D) a partir das cotas do diagrama-pecas.svg.
+"""Gera os STL das peças do robo4 (impressêo 3D) a partir das cotas do diagrama-pecas.svg.
 
 Uso:  ~/.local/share/cad-venv/bin/python cad/gerar_stl.py [pasta_de_saida]
 Precisa de: pip install manifold3d trimesh numpy
 
 Medidas em mm. Cada peça é desenhada com a origem no canto de cima à esquerda (y para baixo),
-igual às cotas do guia. Furos já vêm com folga para impressão FDM.
+igual às cotas do guia. Furos já vêm com folga para impressêo FDM.
 """
 import sys
 from pathlib import Path
