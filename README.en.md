@@ -1,6 +1,6 @@
 # robo4 — quadruped robot with knees
 
-[![robo4 — quadruped robot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![robo4 — quadruped robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo4/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ robo4 is a complete plan for building a small, walking quadruped robot at home (
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-robo4/guia/en/**
 
 Detailed plan (decisions, parts, pins, common issues): [PLANO.md](PLANO.md) (in Portuguese)
 

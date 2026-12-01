@@ -1,6 +1,6 @@
 # robo4 — robot cuadrúpedo con rodillas
 
-[![robo4 — robot cuadrúpedo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![robo4 — robot cuadrúpedo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo4/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ robo4 es un plan completo para construir en casa un pequeño robot de cuatro pat
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-robo4/guia/es/**
 
 Plan detallado (decisiones, piezas, pines, problemas comunes): [PLANO.md](PLANO.md) (en portugués)
 
