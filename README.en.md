@@ -20,7 +20,7 @@ Detailed plan (decisions, parts, pins, common issues): [PLANO.md](PLANO.md) (in 
 |---|---|
 | `PLANO.md` | Complete build plan |
 | `firmware/montagem/` | Sketch that sets all 8 servos to 90° for attaching the legs |
-| `firmware/robo4/` | Firmware: inverse kARCKHÉtics, trot, slow walk, turning, EEPROM calibration |
+| `firmware/arckhe-robo4/` | Firmware: inverse kARCKHÉtics, trot, slow walk, turning, EEPROM calibration |
 | `guia/assets/diagrama-*.svg` | Diagrams: wiring, pins, leg geometry, calibration, gait (PT, `-en`, `-es`) |
 | `guia/assets/*.jpg` | AI-generated illustrations (kit, exploded view, leg, wiring, assembled robot) |
 | `guia/` | Guide page in PT, `guia/en/`, and `guia/es/` |
@@ -45,7 +45,7 @@ Legend: 🧠 you (with Nei) · ⚙️ command/script · 🤖 `claude -p`
 | 6 | Mount the thighs vertically and the shins at 90° | [calibration diagram](guia/assets/diagrama-calibracao-en.svg) | 🧠 |
 | 7 | Upload the firmware | `arduino-cli compile --fqbn arduino:avr:uno firmware/robo4 && arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/robo4` | ⚙️ |
 | 8 | Calibrate using the Serial Monitor (`m`, `o <perna> <junta> <graus>`, `p`, `g`) | `arduino-cli monitor -p /dev/ttyACM0 -c baudrate=9600` | 🧠 |
-| 9 | Stand upright (`x`) and correct `SENTIDO[][]` if any leg bends the wrong way | edit `firmware/robo4/robo4.ino` and repeat step 7 | 🧠 |
+| 9 | Stand upright (`x`) and correct `SENTIDO[][]` if any leg bends the wrong way | edit `firmware/arckhe-robo4/robo4.ino` and repeat step 7 | 🧠 |
 | 10 | Slow walk (`c`), then trot (`w s a d`) | Serial Monitor | 🧠 |
 | 11 | Update the guide/diagrams and publish | `git add -A && git commit && git push` (GitHub Pages via Actions) | 🧠 |
 

@@ -20,7 +20,7 @@ Plan detallado (decisiones, piezas, pines, problemas comunes): [PLANO.md](PLANO.
 |---|---|
 | `PLANO.md` | Plan completo de construcción |
 | `firmware/montagem/` | Sketch que pone los 8 servos en 90° para montar las patas |
-| `firmware/robo4/` | Firmware: cinemática inversa, trote, marcha lenta, giro, calibración en la EEPROM |
+| `firmware/arckhe-robo4/` | Firmware: cinemática inversa, trote, marcha lenta, giro, calibración en la EEPROM |
 | `guia/assets/diagrama-*.svg` | Diagramas: cableado, pines, geometría de la pata, calibración, marcha (PT, `-en`, `-es`) |
 | `guia/assets/*.jpg` | Ilustraciones generadas por IA (kit, vista explotada, pata, cableado, robot montado) |
 | `guia/` | Página de la guía en PT, `guia/en/` y `guia/es/` |
@@ -45,7 +45,7 @@ Leyenda: 🧠 tú (con Nei) · ⚙️ comando/script · 🤖 `claude -p`
 | 6 | Montar los muslos en vertical y las espinillas en 90° | [diagrama de calibración](guia/assets/diagrama-calibracao-es.svg) | 🧠 |
 | 7 | Cargar el firmware | `arduino-cli compile --fqbn arduino:avr:uno firmware/robo4 && arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/robo4` | ⚙️ |
 | 8 | Calibrar desde el Monitor Serial (`m`, `o <perna> <junta> <graus>`, `p`, `g`) | `arduino-cli monitor -p /dev/ttyACM0 -c baudrate=9600` | 🧠 |
-| 9 | Ponerlo de pie (`x`) y corregir `SENTIDO[][]` si alguna pata se dobla en el sentido equivocado | editar `firmware/robo4/robo4.ino` y repetir el paso 7 | 🧠 |
+| 9 | Ponerlo de pie (`x`) y corregir `SENTIDO[][]` si alguna pata se dobla en el sentido equivocado | editar `firmware/arckhe-robo4/robo4.ino` y repetir el paso 7 | 🧠 |
 | 10 | Marcha lenta (`c`), luego trote (`w s a d`) | Monitor Serial | 🧠 |
 | 11 | Actualizar la guía y los diagramas, y publicar | `git add -A && git commit && git push` (GitHub Pages mediante Actions) | 🧠 |
 

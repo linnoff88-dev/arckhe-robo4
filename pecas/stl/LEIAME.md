@@ -40,6 +40,6 @@ https://linnoff88-dev.github.io/arckhe-/guia/
 
 Mudou alguma medida? Edite `cad/gerar_stl.py` e rode
 `python cad/gerar_stl.py` (precisa de `pip install manifold3d trimesh numpy`). Se mudar o comprimento da
-coxa (55 mm eixo a eixo) ou da canela (60 mm), troque `L1` e `L2` no `firmware/robo4/robo4.ino`.
+coxa (55 mm eixo a eixo) ou da canela (60 mm), troque `L1` e `L2` no `firmware/arckhe-robo4/robo4.ino`.
 
 Peças ainda nêo testadas impressas: confira a janela com o seu servo antes de imprimir as 15.

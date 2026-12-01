@@ -1,8 +1,8 @@
 ï»¿# robo4 ê¢â¬â robêÂ´ quadrêÂºpede com joelhos
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -26,7 +26,7 @@ Plano detalhado (decisêÂµes, peêÂ§as, pinos, problemas comuns): [PLANO
 |---|---|
 | `PLANO.md` | Plano de construêÂ§êÂ£o completo |
 | `firmware/montagem/` | Sketch que pêÂµe os 8 servos em 90êÂ° para encaixar as pernas |
-| `firmware/robo4/` | Firmware: cinemêÂ¡tica inversa, trote, marcha lenta, giro, calibraêÂ§êÂ£o na EEPROM |
+| `firmware/arckhe-robo4/` | Firmware: cinemêÂ¡tica inversa, trote, marcha lenta, giro, calibraêÂ§êÂ£o na EEPROM |
 | `guia/assets/diagrama-*.svg` | Diagramas: fiaêÂ§êÂ£o, pinos, geometria da perna, calibraêÂ§êÂ£o, marcha (PT, `-en`, `-es`) |
 | `guia/assets/*.jpg` | IlustraêÂ§êÂµes geradas por IA (kit, vista explodida, perna, fiaêÂ§êÂ£o, robêÂ´ montado) |
 | `guia/` | PêÂ¡gina do guia em PT, `guia/en/` e `guia/es/` |
@@ -51,7 +51,7 @@ Legenda: ê°Å¸Â§Â  vocêÂª (com o Nei) êÂ· ê¢Å¡â¢ê¯Â�
 | 6 | Montar coxas na vertical e canelas em 90êÂ° | [diagrama de calibraêÂ§êÂ£o](guia/assets/diagrama-calibracao.svg) | ê°Å¸Â§Â  |
 | 7 | Carregar o firmware | `arduino-cli compile --fqbn arduino:avr:uno firmware/robo4 && arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno firmware/robo4` | ê¢Å¡â¢ê¯Â¸Â |
 | 8 | Calibrar pelo Monitor Serial (`m`, `o <perna> <junta> <graus>`, `p`, `g`) | `arduino-cli monitor -p /dev/ttyACM0 -c baudrate=9600` | ê°Å¸Â§Â  |
-| 9 | Ficar em pêÂ© (`x`) e corrigir `SENTIDO[][]` se alguma perna dobrar errado | editar `firmware/robo4/robo4.ino` e repetir o passo 7 | ê°Å¸Â§Â  |
+| 9 | Ficar em pêÂ© (`x`) e corrigir `SENTIDO[][]` se alguma perna dobrar errado | editar `firmware/arckhe-robo4/robo4.ino` e repetir o passo 7 | ê°Å¸Â§Â  |
 | 10 | Marcha lenta (`c`), depois trote (`w s a d`) | Monitor Serial | ê°Å¸Â§Â  |
 | 11 | Atualizar guia/diagramas e publicar | `git add -A && git commit && git push` (GitHub Pages via Actions) | ê°Å¸Â§Â  |
 
@@ -66,6 +66,6 @@ Feito por [ARCKHÉ AI](https://ARCKHÉ AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

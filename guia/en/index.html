@@ -209,7 +209,7 @@
     <tr><td>5.5 × 2.1 mm male P4 plug with pigtail</td><td>1</td><td>R$ 5–10</td><td>Connects the battery to the Uno’s DC jack (the shield covers the VIN pin)</td></tr>
     <tr><td>Red and black 18 AWG wire (~1 m)</td><td>1</td><td>R$ 8–15</td><td>Power line: battery → switch → UBEC → terminal</td></tr>
     <tr><td>2S balance charger</td><td>1</td><td>R$ 60–150</td><td>LiPo batteries must be charged with a balance charger</td></tr>
-    <tr><td>Chassis + 4 thighs + 4 shins</td><td>1 set</td><td>R$ 10–40</td><td>3 mm acrylic or MDF cut to the dimensioned drawing, or 3D printed using the <a href="https://github.com/linnoff88-dev/robo4/tree/main/pecas/stl">STL files</a> (15 pieces, including 4 corner brackets)</td></tr>
+    <tr><td>Chassis + 4 thighs + 4 shins</td><td>1 set</td><td>R$ 10–40</td><td>3 mm acrylic or MDF cut to the dimensioned drawing, or 3D printed using the <a href="https://github.com/linnoff88-dev/arckhe-robo4/tree/main/pecas/stl">STL files</a> (15 pieces, including 4 corner brackets)</td></tr>
     <tr><td>Rubber feet, M2/M3 screws, spacers, zip ties, hook-and-loop tape</td><td>kit</td><td>R$ 30–60</td><td>Mounting and grip</td></tr>
     <tr><td>Optional: HC-05 Bluetooth, HC-SR04 ultrasonic sensor, MPU-6050 IMU</td><td>—</td><td>R$ 50–80</td><td>Phone control, obstacle avoidance, balance</td></tr>
   </table></div>
@@ -298,7 +298,7 @@
   <div class="step"><div class="b">8</div><div>
     <h3>Stand up</h3>
     <p>Type <code>x</code>. The legs will slowly move into a standing pose (each servo moves at most 5° every 20 ms, which also reduces the load on the power supply). All four should bend the same way. If one bends the wrong way, change its sign in <code>SENTIDO[][]</code> in the code, compile, and upload again.</p>
-<pre><span class="c">// firmware/robo4/robo4.ino</span>
+<pre><span class="c">// firmware/arckhe-robo4/robo4.ino</span>
 <span class="k">const int8_t SENTIDO[4][2] = {{1, -1}, {-1, 1}, {1, -1}, {-1, 1}};</span></pre>
   </div></div>
 
@@ -366,7 +366,7 @@
     <tr><td>Servo gets hot</td><td>It is straining against its limit</td><td>Adjust with the <code>o</code> command; check that the leg isn’t hitting the chassis</td></tr>
     <tr><td>Leg bends the wrong way</td><td>Reversed sign, or shin installed facing backward</td><td>Check that the shin points forward at 90° (step 4). If it does, change the sign in <code>SENTIDO[][]</code></td></tr>
     <tr><td>Walks crooked</td><td>Left and right sides are calibrated differently</td><td>Type <code>m</code>, then align the legs with the <code>o</code> command</td></tr>
-    <tr><td>Trips</td><td>Foot doesn’t lift high enough</td><td>Increase <code>ELEVA</code> (constants at the top of <code>firmware/robo4/robo4.ino</code>)</td></tr>
+    <tr><td>Trips</td><td>Foot doesn’t lift high enough</td><td>Increase <code>ELEVA</code> (constants at the top of <code>firmware/arckhe-robo4/robo4.ino</code>)</td></tr>
     <tr><td>Falls sideways during the trot</td><td>Stride is too long or too fast</td><td>Decrease <code>PASSO</code> or increase <code>CICLO_TROTE</code></td></tr>
     <tr><td>Code won’t upload</td><td>Bluetooth is connected to D0/D1</td><td>Disconnect the module during upload</td></tr>
   </table></div>

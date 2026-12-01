@@ -209,7 +209,7 @@
     <tr><td>Plugue P4 macho 5,5 × 2,1 mm com rabicho</td><td>1</td><td>R$ 5–10</td><td>Leva a bateria ao jack DC do Uno (o shield cobre o pino VIN)</td></tr>
     <tr><td>Fio 18 AWG vermelho e preto (~1 m)</td><td>1</td><td>R$ 8–15</td><td>Linha de força bateria → chave → UBEC → borne</td></tr>
     <tr><td>Carregador balanceado 2S</td><td>1</td><td>R$ 60–150</td><td>LiPo só carrega com balanceador</td></tr>
-    <tr><td>Chassi + 4 coxas + 4 canelas</td><td>1 jogo</td><td>R$ 10–40</td><td>Acrílico ou MDF de 3 mm cortado pelo desenho com cotas, ou impresso em 3D com os <a href="https://github.com/linnoff88-dev/robo4/tree/main/pecas/stl">arquivos STL</a> (15 peças, incluindo 4 cantoneiras)</td></tr>
+    <tr><td>Chassi + 4 coxas + 4 canelas</td><td>1 jogo</td><td>R$ 10–40</td><td>Acrílico ou MDF de 3 mm cortado pelo desenho com cotas, ou impresso em 3D com os <a href="https://github.com/linnoff88-dev/arckhe-robo4/tree/main/pecas/stl">arquivos STL</a> (15 peças, incluindo 4 cantoneiras)</td></tr>
     <tr><td>Pés de borracha, parafusos M2/M3, espaçadores, abraçadeiras, velcro</td><td>kit</td><td>R$ 30–60</td><td>Fixaçêo e aderência</td></tr>
     <tr><td>Opcionais: Bluetooth HC-05, ultrassom HC-SR04, IMU MPU-6050</td><td>—</td><td>R$ 50–80</td><td>Controle pelo celular, desviar de obstáculo, equilíbrio</td></tr>
   </table></div>
@@ -298,7 +298,7 @@
   <div class="step"><div class="b">8</div><div>
     <h3>Fique em pé</h3>
     <p>Digite <code>x</code>. As pernas vêo aos poucos até a pose em pé (cada servo anda no máximo 5° a cada 20 ms, o que também poupa a fonte). As quatro devem dobrar igual. Se alguma dobrar para o lado errado, troque o sinal dela em <code>SENTIDO[][]</code> no código, compile e carregue de novo.</p>
-<pre><span class="c">// firmware/robo4/robo4.ino</span>
+<pre><span class="c">// firmware/arckhe-robo4/robo4.ino</span>
 <span class="k">const int8_t SENTIDO[4][2] = {{1, -1}, {-1, 1}, {1, -1}, {-1, 1}};</span></pre>
   </div></div>
 
@@ -366,7 +366,7 @@
     <tr><td>Servo esquenta</td><td>Forçando contra o limite</td><td>Ajuste com o comando <code>o</code>; veja se a perna nêo bate no chassi</td></tr>
     <tr><td>Perna dobra para o lado errado</td><td>Sinal invertido, ou canela montada apontando para trás</td><td>Confira se a canela aponta para a frente em 90° (passo 4); se sim, troque o sinal em <code>SENTIDO[][]</code></td></tr>
     <tr><td>Anda torto</td><td>Lados calibrados diferente</td><td>Comando <code>m</code>, depois iguale as pernas com o comando <code>o</code></td></tr>
-    <tr><td>Tropeça</td><td>Pé sobe pouco</td><td>Aumente <code>ELEVA</code> (constantes no topo de <code>firmware/robo4/robo4.ino</code>)</td></tr>
+    <tr><td>Tropeça</td><td>Pé sobe pouco</td><td>Aumente <code>ELEVA</code> (constantes no topo de <code>firmware/arckhe-robo4/robo4.ino</code>)</td></tr>
     <tr><td>Cai para o lado no trote</td><td>Passo longo ou rápido demais</td><td>Diminua <code>PASSO</code> ou aumente <code>CICLO_TROTE</code></td></tr>
     <tr><td>Nêo carrega o código</td><td>Bluetooth ligado no D0/D1</td><td>Desligue o módulo durante o upload</td></tr>
   </table></div>
