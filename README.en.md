@@ -55,4 +55,4 @@ The code compiles for `arduino:avr:uno` (38% of program memory, 19% of RAM). **I
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI).
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

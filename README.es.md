@@ -55,4 +55,4 @@ El código compila para `arduino:avr:uno` (38% de la memoria de programa, 19% de
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
