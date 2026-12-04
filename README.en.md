@@ -1,6 +1,6 @@
 # robo4 — quadruped robot with knees
 
-[![robo4 — quadruped robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo4/guia/en/)
+[![robo4 — quadruped robot](https://linnoff88-dev.github.io/arckhe-robo4/guia/)](https://linnoff88-dev.github.io/arckhe-robo4/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

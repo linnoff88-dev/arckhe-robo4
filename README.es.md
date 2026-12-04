@@ -1,6 +1,6 @@
 # robo4 — robot cuadrúpedo con rodillas
 
-[![robo4 — robot cuadrúpedo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo4/guia/es/)
+[![robo4 — robot cuadrúpedo](https://linnoff88-dev.github.io/arckhe-robo4/guia/)](https://linnoff88-dev.github.io/arckhe-robo4/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
