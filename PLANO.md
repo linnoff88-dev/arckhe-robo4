@@ -122,7 +122,7 @@ O sinal vem do espelhamento do lado direito. Ele depende de como você parafusou
 
 ## 6. Como o código funciona
 
-- **Cinemática inversa** (`cARCKHÉtica()`): dado onde o pé deve estar (x para frente, y para baixo, em mm), calcula o ângulo do quadril e do joelho pela lei dos cossenos. Em pé (x = 0, y = 85): quadril ≈ −44,7°, joelho ≈ 95,2°. Conferido pela cinemática direta (o pé volta ao ponto pedido).
+- **Cinemática inversa** (`cinematica()`): dado onde o pé deve estar (x para frente, y para baixo, em mm), calcula o ângulo do quadril e do joelho pela lei dos cossenos. Em pé (x = 0, y = 85): quadril ≈ −44,7°, joelho ≈ 95,2°. Conferido pela cinemática direta (o pé volta ao ponto pedido).
 - **Mapeamento para o servo** (`moverJunta()`): 90° no servo = coxa vertical e joelho a 90°. Ângulo enviado = `90 + sinal × ângulo + ajuste`, limitado a 10–170°.
 - **Marcha** (`peNoCiclo()`): no apoio o pé vai de +passo/2 a −passo/2 no chêo (empurra o corpo para frente); no balanço ele volta pelo ar num arco senoidal de altura `ELEVA`.
 - **Partida suave**: liga um servo por vez (200 ms entre eles) e cada servo anda no máximo 5° por atualizaçêo, entêo ficar em pé leva ~0,3 s e nêo dá pico dos 8 juntos. Sem calibraçêo gravada fica em modo montagem; com calibraçêo, fica em pé.
