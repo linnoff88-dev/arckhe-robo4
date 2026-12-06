@@ -55,4 +55,4 @@ O código compila para `arduino:avr:uno` (38% da memória de programa, 19% da RA
 
 ---
 
-Feito por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo4).
+Feito por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo4/).
